@@ -17,9 +17,7 @@ CREATE TABLE Customers (
     RegistrationDate DATE NOT NULL
 );
 
-
 -- CREATE ACCOUNTS TABLE
-
 
 CREATE TABLE Accounts (
     AccountID     INT PRIMARY KEY,
